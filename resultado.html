@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html><body>
+<script>
+const s=parseInt(new URLSearchParams(location.search).get("score"));
+let r="Poucos indícios";
+if(s>=30&&s<60)r="Indícios leves";
+else if(s>=60&&s<90)r="Indícios moderados";
+else if(s>=90)r="Indícios elevados";
+document.write("<h2>Resultado</h2><p>"+r+"</p>");
+</script>
+<p>Este resultado não é diagnóstico.</p>
+</body></html>
